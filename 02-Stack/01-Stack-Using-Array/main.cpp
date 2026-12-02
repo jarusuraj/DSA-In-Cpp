@@ -34,11 +34,11 @@ bool isEmpty()
 }
 bool isFull()
 {
-    return topIndex == 4;
+    return topIndex == 5;
 }
 int peek()
 {
-    return stack[topIndex];
+    return stack[topIndex-1];
 }
 void printStack()
 {
